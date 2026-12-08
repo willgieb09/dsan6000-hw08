@@ -1,0 +1,27 @@
+[project]
+name = "dsan6000-hw08"
+version = "0.1.0"
+description = "DSAN 6000 Homework 8: Distributed NLP with Spark"
+readme = "README.md"
+authors = [
+    { name = "jpowerj", email = "jjacobs3@cs.stanford.edu" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "boto3>=1.44.13",
+    "ipykernel>=7.4.0",
+    "numpy>=2.5.5",
+    "pandas==2.3.3",
+    "pyarrow>=26.0.1",
+    "pyspark==4.1.2",
+    "setuptools>=84.2.1",
+    "spark-nlp>=7.0.1",
+    "spark-nlp-display>=5.0",
+]
+
+[project.scripts]
+dsan6000-hw08 = "dsan6000_hw08:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
